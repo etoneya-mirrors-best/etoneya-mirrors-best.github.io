@@ -6,63 +6,63 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0128 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0129 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 43.114.179.188
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-- name: '0208 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0209 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 43.114.176.135
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   udp: true
-- name: '0248 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0249 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 151.244.213.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0265 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0266 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 8.209.65.34
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '0275 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0276 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 151.244.213.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0354 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0356 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 47.245.177.97
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   udp: true
-- name: '0520 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0523 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: ss
   server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '0596 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0599 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 45.196.97.184
   port: 8388
   cipher: aes-256-gcm
   password: kbK0Xi4JtzQAfWEh3DDbBQ
   udp: true
-- name: '0787 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0791 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
   type: ss
   server: 151.244.213.54
   port: 19999
@@ -153,15 +153,15 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0128 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0208 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0248 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0265 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0275 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0354 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0520 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0596 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0787 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0129 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0209 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0249 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0266 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0276 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0356 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0523 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0599 | 🇩🇪 Germany | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0791 | 🇧🇷 Brazil | SS | 🔉 YTM | 📺 YT | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
